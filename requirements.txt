@@ -1,0 +1,11 @@
+tensorflow
+keras
+torch
+numpy
+pandas
+matplotlib
+nltk
+gensim
+beautifulsoup4
+opendatasets
+scikit-learn
